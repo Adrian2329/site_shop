@@ -1,0 +1,5 @@
+DB DIAGRAM::
+https://drive.google.com/file/d/19W5Jf89CM2vwLxG9-Tas5ZyvXKMXHLly/view?usp=sharing
+LOGIC UML DIAGRAM::
+https://drive.google.com/file/d/1smYco2WyjqWNZwMoAXzmvEqWTxZog0Ht/view?usp=sharing
+
